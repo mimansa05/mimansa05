@@ -140,7 +140,7 @@ A compiler for a restricted SQL-like language, in plain Java.
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=mimansa05&theme=react-dark&hide_border=true&area=true&color=a78bfa&line=7c3aed&point=ffffff" width="100%" />
 
 <!-- Contribution snake: needs .github/workflows/snake.yml (included) -->
-<img src="https://raw.githubusercontent.com/mimansa05/mimansa05/output/github-snake-dark.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/mimansa05/mimansa05/output/github-snake-dark.svg?v=2" width="100%" />
 
 </div>
 
