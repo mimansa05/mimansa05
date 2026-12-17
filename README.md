@@ -2,10 +2,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Mimansa%20Sharma&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Systems%20%E2%80%A2%20Distributed%20Systems%20%E2%80%A2%20AI%20%E2%80%A2%20Backend%20Engineering&descSize=18&descAlignY=58" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Mimansa%20Sharma&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20%E2%80%A2%20AI%20%E2%80%A2%20Systems%20%E2%80%A2%20Compilers%20%E2%80%A2%20Problem%20Solving&descSize=18&descAlignY=58" width="100%" alt="header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&lines=Building+a+message+broker+from+scratch+in+Java;Exploring+distributed+systems+%26+AI+safety;Backend+engineer+%7C+Spring+Boot+%7C+Kafka+%7C+Redis;Understanding+systems+from+first+principles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&height=50&lines=Building+full-stack+apps+with+React+%26+Spring+Boot;Exploring+AI+systems%2C+safety+%26+evaluation;Writing+compilers+%26+message+brokers+from+scratch;Understanding+systems+from+first+principles" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -21,12 +21,14 @@
 
 ## 👩‍💻 About
 
-CS undergrad at **BMSCE** (CGPA **9.34/10**) who likes knowing what happens *underneath* the framework. I build backend systems, distributed infrastructure and AI tooling, and I learn by building, reading source code and breaking things on purpose.
+CS undergrad at **BMSCE** (CGPA **9.34/10**) who likes knowing what happens *underneath* the framework. I build across the stack: full-stack web apps, AI tooling, distributed systems and compilers. I learn by building, reading source code and breaking things on purpose.
 
-- 🔧 Backend intern at **OneTappe Solutions** (AI-chatbot backends, JWT, Redis, Docker) and **Infyntrek Systems** (Spring Boot services, real-time tracking pipelines)
-- 📨 Currently building **OrbitMQ**, a Kafka-style message broker with a custom TCP protocol, in Java
-- 🛡️ Built **FailSafe-AI**, an AI safety evaluation framework covering 20+ attack vectors
-- 🧠 Learning: advanced DSA, system design, distributed systems, AI agent architecture, AI safety and evaluation
+- 🌐 **Full-stack:** React dashboards with real-time WebSockets on top of FastAPI and Spring Boot services
+- 🤖 **AI:** an AI safety evaluation framework (20+ attack vectors) and a satellite-imagery forest-loss detection pipeline
+- ⚙️ **Systems:** **OrbitMQ**, a Kafka-style message broker with a custom TCP protocol, in Java
+- 🧮 **Compilers:** **MiniSQL Compiler**, a full six-phase compiler for a SQL-like language
+- 💼 **Experience:** software internships at **OneTappe Solutions** (AI-chatbot platforms) and **Infyntrek Systems** (production services, real-time tracking)
+- 🧠 **Learning:** advanced DSA, system design, distributed systems, AI agent architecture, AI safety and evaluation
 
 ---
 
@@ -109,9 +111,16 @@ A compiler for a restricted SQL-like language, in plain Java.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,py,c,js,react,nextjs,nodejs,html,css&perline=9" /><br/>
-<img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql,mongodb,redis,kafka,docker&perline=8" /><br/>
-<img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode&perline=5" />
+| | |
+|:--|:--|
+| **Languages** | Java · Python · C · JavaScript · SQL |
+| **Frontend** | React · Next.js · HTML · CSS · WebSockets |
+| **Backend & APIs** | Spring Boot · FastAPI · Node.js · REST · JWT |
+| **AI & Data** | LLM basics · RAG basics · Agentic AI basics · Prompt engineering · Model evaluation |
+| **Data & Infra** | PostgreSQL · MySQL · MongoDB · Redis · Kafka · Docker |
+| **Tools** | Git · GitHub · Postman · IntelliJ IDEA · VS Code |
+
+<img src="https://skillicons.dev/icons?i=java,py,c,js,react,nextjs,html,css,spring,fastapi,nodejs,postgres,mysql,mongodb,redis,kafka,docker,git,github,postman,idea,vscode&perline=11" />
 
 </div>
 
